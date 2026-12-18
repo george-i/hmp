@@ -164,9 +164,9 @@ Retrieving records consumes context. Verifying and maintaining them takes time. 
 
 ## Implementations and demo
 
-- [**Nabu HMP**](https://github.com/george-i/nabu-hmp/blob/main/hmp-nabu.md) is a file-based framework for coding agents. It provides an operating manual, a map of project records and a CLI that checks their consistency. It does not run application tests or judge the evidence.
-- [**Nabu Agent HMP**](https://github.com/george-i/nabu-agent-hmp/blob/main/README.md) is a Node.js framework for application agents. The backend selects a workflow for each request, and Nabu supplies the relevant records to the AI provider. Backend actions and record updates require separate permissions.
-- [**Nabu Rover**](https://github.com/george-i/nabu-hmp-rover/blob/main/README.md) is a hands-on simulator that demonstrates HMP-style workflows and investigations. You build and drive a rover; Agent Nabu uses saved run logs to help explain failures without operating the simulator.
+- [**Nabu HMP**](https://github.com/george-i/nabu-hmp) is a file-based framework for coding agents. It provides an operating manual, a map of project records and a CLI that checks their consistency. It does not run application tests or judge the evidence.
+- [**Nabu Agent HMP**](https://github.com/george-i/nabu-agent-hmp) is a Node.js framework for application agents. The backend selects a workflow for each request, and Nabu supplies the relevant records to the AI provider. Backend actions and record updates require separate permissions.
+- [**Nabu Rover**](https://github.com/george-i/nabu-hmp-rover) is a hands-on simulator that demonstrates HMP-style workflows and investigations. You build and drive a rover; Agent Nabu uses saved run logs to help explain failures without operating the simulator.
 
 None of these tools is required to adopt HMP. You can use existing project documentation, issue trackers and test suites instead. What matters is whether the next assignment can build on what the last one established.
 
