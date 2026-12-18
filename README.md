@@ -4,7 +4,9 @@
 
 **We commit the code, but often leave the reasoning in the chat.**
 
-Without that context, the next developer or AI agent has to rediscover what the team already knew or did.
+It’s like writing a novel: in the first chapter, you establish that John is married. A few chapters later, you forget that detail and write that he’s never been married.
+
+When the reasons behind a software decision live only in a chat, the next developer or AI agent may unknowingly contradict that decision or spend time rediscovering why it was made.
 
 ## Role and objective
 
